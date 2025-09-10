@@ -142,7 +142,7 @@ function Home() {
             </div>
             <br />
             <p className="text-sm font-serif md:text-md text-justify">
-            I’m Anshul Kumar—a passionate Developer, Programmer, and Problem-Solver, on a mission to turn ideas into reality through code. With a knack for creativity and a solid foundation in technology, I specialize in building solutions that are as functional as they are innovative. Whether it's crafting robust web applications or exploring the vast depths of programming, I'm driven by the thrill of continuous learning and improvement.
+            I’m Adarsh Kumar—a passionate Developer, Programmer, and Problem-Solver, on a mission to turn ideas into reality through code. With a knack for creativity and a solid foundation in technology, I specialize in building solutions that are as functional as they are innovative. Whether it's crafting robust web applications or exploring the vast depths of programming, I'm driven by the thrill of continuous learning and improvement.
             </p>
             <br />
             {/*social media*/}
