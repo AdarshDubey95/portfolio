@@ -142,7 +142,7 @@ function Home() {
             </div>
             <br />
             <p className="text-sm font-serif md:text-md text-justify">
-            I’m Adarsh Kumar—a passionate Developer, Programmer, and Problem-Solver, on a mission to turn ideas into reality through code. With a knack for creativity and a solid foundation in technology, I specialize in building solutions that are as functional as they are innovative. Whether it's crafting robust web applications or exploring the vast depths of programming, I'm driven by the thrill of continuous learning and improvement.
+            I’m Adarsh Dubey—a passionate Developer, Programmer, and Problem-Solver, on a mission to turn ideas into reality through code. With a knack for creativity and a solid foundation in technology, I specialize in building solutions that are as functional as they are innovative. Whether it's crafting robust web applications or exploring the vast depths of programming, I'm driven by the thrill of continuous learning and improvement.
             </p>
             <br />
             {/*social media*/}
@@ -150,28 +150,15 @@ function Home() {
               <div className="space-y-2">
                 <h1 className="font-bold">Available on</h1>
                 <ul className="flex space-x-5">
+                 
+                 
                   <li>
-                    <a href="https://www.facebook.com/">
-                      <FaFacebookSquare className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300" />
-                    </a>
-                  </li>
-                  <li>
-                    <a href="http://t.me/">
-                      <BsTelegram className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300" />
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://www.instagram.com/">
-                      <FaSquareInstagram className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300" />
-                    </a>
-                  </li>
-                  <li>
-                    <a href="https://www.linkedin.com/in/anshulkumar72/">
+                    <a href="https://www.linkedin.com/in/adarsh-dubey-4b889a2a3/">
                       <IoLogoLinkedin className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300" />
                     </a>
                   </li>
                   <li>
-                    <a href="https://github.com/AnshulKumar72/">
+                    <a href="https://github.com/AdarshDubey95">
                       <FaSquareGithub className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300" />
                     </a>
                   </li>

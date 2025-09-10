@@ -14,25 +14,15 @@ function Footer() {
         <div className="max-w-screen-2xl bg-gray-200 shadow-gray-400 container mx-auto px-4 md:px-20 my-20 shadow-2xl mt-10 mb-0">
           <div className="flex flex-col items-center justify-center">
             <div className="flex space-x-4 mt-4">
-                <a href="https://www.facebook.com/">
-              <FaSquareFacebook
-                size={24}
-                className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300"
-              />
-              </a>
-              <a href="https://github.com/AnshulKumar72/">
+               
+              <a href="https://github.com/AdarshDubey95">
               <FaSquareGithub
                 size={24}
                 className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300"
               />
               </a>
-              <a href="https://www.instagram.com/">
-              <FaSquareInstagram
-                size={24}
-                className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300"
-              />
-              </a>
-              <a href="https://www.linkedin.com/in/anshulkumar72/">
+             
+              <a href="https://www.linkedin.com/in/adarsh-dubey-4b889a2a3/">
               <FaLinkedin
                 size={24}
                 className="text-2xl cursor-pointer hover:scale-110 hover:bg-pink-700 rounded duration-300"
